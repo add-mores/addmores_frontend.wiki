@@ -1,1 +1,1 @@
-Welcome to the Add-More team - Frontend wiki!
+Welcome to the Add-More team Front-end wiki!
