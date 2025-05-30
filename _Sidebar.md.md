@@ -17,7 +17,7 @@
 - [Pull Request 규칙](pull-request-rules)
 
 ## 📘 Ground Rules
-- [팀 협업 규칙](Ground-rule)
+- [팀 협업 규칙](https://github.com/add-mores/backend/wiki/Ground-rule)
 - [역할 분담표](Team-Roles)
 
 ---
